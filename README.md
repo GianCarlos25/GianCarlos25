@@ -174,4 +174,4 @@ Linux / Windows          5 hrs               ███████████�
 ```
 
 
-<!-- last-update: 2027-01-01 -->
+<!-- last-update: 2027-01-02 -->
